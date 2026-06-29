@@ -1,0 +1,50 @@
+[
+  {
+    "provinsi": "Sulawesi Tengah",
+    "bnpb": 412,
+    "dibi": 243,
+    "delta": 41
+  },
+  {
+    "provinsi": "Riau",
+    "bnpb": 521,
+    "dibi": 323,
+    "delta": 38
+  },
+  {
+    "provinsi": "Papua Barat",
+    "bnpb": 198,
+    "dibi": 133,
+    "delta": 33
+  },
+  {
+    "provinsi": "Kalimantan Selatan",
+    "bnpb": 532,
+    "dibi": 360,
+    "delta": 32
+  },
+  {
+    "provinsi": "Nusa Tenggara Timur",
+    "bnpb": 267,
+    "dibi": 193,
+    "delta": 28
+  },
+  {
+    "provinsi": "Jawa Tengah",
+    "bnpb": 847,
+    "dibi": 635,
+    "delta": 25
+  },
+  {
+    "provinsi": "Kalimantan Timur",
+    "bnpb": 289,
+    "dibi": 225,
+    "delta": 22
+  },
+  {
+    "provinsi": "Maluku",
+    "bnpb": 178,
+    "dibi": 142,
+    "delta": 20
+  }
+]

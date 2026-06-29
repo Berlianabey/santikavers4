@@ -1,0 +1,295 @@
+{
+  "nodes": [
+    {
+      "id": "BMKG",
+      "label": "BMKG",
+      "type": "institution",
+      "color": "#28c882",
+      "size": 30,
+      "desc": "ERA5 Reanalysis | 4.560 baris | 38 provinsi | 2015-2024"
+    },
+    {
+      "id": "DIBI",
+      "label": "DIBI",
+      "type": "institution",
+      "color": "#e8a830",
+      "size": 30,
+      "desc": "Registry Bencana Nasional | 19 baris | per hazard | 2008-2026"
+    },
+    {
+      "id": "BNPB",
+      "label": "BNPB",
+      "type": "institution",
+      "color": "#4a90e0",
+      "size": 30,
+      "desc": "Data Insiden | 21 insiden unik | Nasional"
+    },
+    {
+      "id": "Banjir",
+      "label": "Banjir",
+      "type": "hazard",
+      "color": "#8060e0",
+      "size": 18,
+      "desc": "AF02, AF15, AF16 — 105 anomali panel"
+    },
+    {
+      "id": "Longsor",
+      "label": "Longsor",
+      "type": "hazard",
+      "color": "#8060e0",
+      "size": 16,
+      "desc": "AF03, AF19 — 102 anomali panel"
+    },
+    {
+      "id": "Karhutla",
+      "label": "Karhutla\n2023",
+      "type": "contradiction",
+      "color": "#e03a52",
+      "size": 25,
+      "desc": "AF01 — Z=+3.2σ, x8 lonjakan DIBI KRITIS"
+    },
+    {
+      "id": "Gempa",
+      "label": "Gempa\nBumi",
+      "type": "hazard",
+      "color": "#8060e0",
+      "size": 14,
+      "desc": "AF04, AF22 — 110 anomali panel"
+    },
+    {
+      "id": "CuacaEkstrem",
+      "label": "Cuaca\nEkstrem",
+      "type": "hazard",
+      "color": "#8060e0",
+      "size": 16,
+      "desc": "AF05, AF17 — 106 anomali panel"
+    },
+    {
+      "id": "Kekeringan",
+      "label": "Kekeringan",
+      "type": "hazard",
+      "color": "#8060e0",
+      "size": 13,
+      "desc": "AF25, AF34 — 71 anomali panel"
+    },
+    {
+      "id": "RuleEngine",
+      "label": "Rule\nEngine",
+      "type": "process",
+      "color": "#2060d0",
+      "size": 20,
+      "desc": "Q75/P25 threshold | 704 ANOMALI | 1.956 SINKRON"
+    },
+    {
+      "id": "PanelOLS",
+      "label": "Panel\nOLS",
+      "type": "process",
+      "color": "#2060d0",
+      "size": 18,
+      "desc": "Model 3b: β=? | Hazard+Provinsi FE | HC3"
+    },
+    {
+      "id": "MoransI",
+      "label": "Moran's I",
+      "type": "process",
+      "color": "#2060d0",
+      "size": 15,
+      "desc": "I=0.1233, p=0.001 — SIGNIFIKAN"
+    },
+    {
+      "id": "ADFKPSS",
+      "label": "ADF+KPSS",
+      "type": "process",
+      "color": "#2060d0",
+      "size": 14,
+      "desc": "Residual p=0.000 — STASIONER"
+    },
+    {
+      "id": "CI",
+      "label": "CI=0.875",
+      "type": "metric",
+      "color": "#d08000",
+      "size": 14,
+      "desc": "87.5% sel panel memiliki data dari semua silo"
+    },
+    {
+      "id": "CSI",
+      "label": "CSI=0.735",
+      "type": "metric",
+      "color": "#d08000",
+      "size": 14,
+      "desc": "73.5% data tersedia tidak berkontradiksi"
+    },
+    {
+      "id": "RI",
+      "label": "RI=0.805",
+      "type": "metric",
+      "color": "#d08000",
+      "size": 16,
+      "desc": "Reliability Index gabungan"
+    },
+    {
+      "id": "Fragmentasi",
+      "label": "Fragmentasi\nDiterima",
+      "type": "output",
+      "color": "#e03a52",
+      "size": 22,
+      "desc": "β tidak signifikan | 23.2% anomali | Hipotesis DITERIMA"
+    },
+    {
+      "id": "Rekomendasi",
+      "label": "Rekomendasi\nKebijakan",
+      "type": "output",
+      "color": "#0a9a60",
+      "size": 22,
+      "desc": "Integrasi API | Standarisasi metadata | Audit CI+CSI"
+    }
+  ],
+  "edges": [
+    {
+      "from": "BMKG",
+      "to": "Banjir",
+      "rel": "validates"
+    },
+    {
+      "from": "BMKG",
+      "to": "Longsor",
+      "rel": "validates"
+    },
+    {
+      "from": "BMKG",
+      "to": "Karhutla",
+      "rel": "validates"
+    },
+    {
+      "from": "BMKG",
+      "to": "CuacaEkstrem",
+      "rel": "validates"
+    },
+    {
+      "from": "DIBI",
+      "to": "Banjir",
+      "rel": "aggregates"
+    },
+    {
+      "from": "DIBI",
+      "to": "Karhutla",
+      "rel": "aggregates"
+    },
+    {
+      "from": "DIBI",
+      "to": "Gempa",
+      "rel": "aggregates"
+    },
+    {
+      "from": "DIBI",
+      "to": "Kekeringan",
+      "rel": "aggregates"
+    },
+    {
+      "from": "BNPB",
+      "to": "Banjir",
+      "rel": "incidents"
+    },
+    {
+      "from": "BNPB",
+      "to": "Longsor",
+      "rel": "incidents"
+    },
+    {
+      "from": "BMKG",
+      "to": "ADFKPSS",
+      "rel": "provides"
+    },
+    {
+      "from": "BMKG",
+      "to": "MoransI",
+      "rel": "provides"
+    },
+    {
+      "from": "BMKG",
+      "to": "RuleEngine",
+      "rel": "provides"
+    },
+    {
+      "from": "BMKG",
+      "to": "PanelOLS",
+      "rel": "validates"
+    },
+    {
+      "from": "DIBI",
+      "to": "RuleEngine",
+      "rel": "provides"
+    },
+    {
+      "from": "DIBI",
+      "to": "PanelOLS",
+      "rel": "provides"
+    },
+    {
+      "from": "BNPB",
+      "to": "PanelOLS",
+      "rel": "provides"
+    },
+    {
+      "from": "BNPB",
+      "to": "RuleEngine",
+      "rel": "provides"
+    },
+    {
+      "from": "RuleEngine",
+      "to": "Karhutla",
+      "rel": "detects"
+    },
+    {
+      "from": "RuleEngine",
+      "to": "CI",
+      "rel": "computes"
+    },
+    {
+      "from": "RuleEngine",
+      "to": "CSI",
+      "rel": "computes"
+    },
+    {
+      "from": "CI",
+      "to": "RI",
+      "rel": "composes"
+    },
+    {
+      "from": "CSI",
+      "to": "RI",
+      "rel": "composes"
+    },
+    {
+      "from": "PanelOLS",
+      "to": "Fragmentasi",
+      "rel": "confirms"
+    },
+    {
+      "from": "Karhutla",
+      "to": "Fragmentasi",
+      "rel": "supports"
+    },
+    {
+      "from": "RI",
+      "to": "Fragmentasi",
+      "rel": "informs"
+    },
+    {
+      "from": "MoransI",
+      "to": "Fragmentasi",
+      "rel": "contextualizes"
+    },
+    {
+      "from": "Fragmentasi",
+      "to": "Rekomendasi",
+      "rel": "implies"
+    },
+    {
+      "from": "RI",
+      "to": "Rekomendasi",
+      "rel": "guides"
+    }
+  ]
+}
